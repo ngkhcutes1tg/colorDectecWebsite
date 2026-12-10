@@ -1,5 +1,5 @@
 // Link mô hình 
-const MODEL_URL = "https://teachablemachine.withgoogle.com/models/IrIHpydS7/";
+const MODEL_URL = "https://teachablemachine.withgoogle.com/models/glC_Xa9U1/";
 
 // Tên (key) phải TRÙNG tên lớp trong Teachable Machine
 const HEX = {"đỏ":"#e53935","cam":"#fb8c00","vàng":"#fdd835","đen":"#212121","hồng":"#f48fb1","nâu":"#795548","tím":"#8e24aa","xanh lá":"#43a047","chàm":"#3f51b5","be":"#e8d8b9","bạc":"#c0c0c0","trắng":"#ffffff","xám":"#9e9e9e","xanh dương, lam":"#1e88e5"};
